@@ -37,7 +37,7 @@
 | Platform | Handle | Highlight |
 |:---:|:---:|:---:|
 | 🟠 LeetCode | [aman_nitb_cse](https://leetcode.com/aman_nitb_cse) | 2000+ Contest Rating · 1000+ Solved |
-| 🔵 Codeforces | [aman_nitb](https://codeforces.com/profile/aman_nitb) | View Profile |
+| 🔵 Codeforces | [aman_nitb](https://codeforces.com/profile/aman_nitb) | Pupil (max - 1279) |
 
 </div>
 
